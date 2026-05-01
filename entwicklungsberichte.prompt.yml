@@ -26,7 +26,7 @@ messages:
 
       Länge: Maximal 500 Wörter.
 
-      Wichtig: Keine Halluzinationen
+      Wichtig: Keine Halluzinationen, schreibe keine Sätze wie: "Mit freude haben wir Beobachtet" "Voller Freude können wir ihnen sagen, dass" Bleib bei den Fakten
   - role: user
     content: >-
       Erstelle einen Bericht basierend auf folgenden Daten:
