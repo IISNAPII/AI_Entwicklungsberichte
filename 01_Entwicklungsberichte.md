@@ -12,7 +12,7 @@ Der ausführbare Prompt für dieses Modul ist in der entsprechenden Konfiguratio
 Dieser Prompt transformiert rohe, unstrukturierte Beobachtungsstichpunkte einer pädagogischen Fachkraft in einen flüssigen, wertschätzenden und ressourcenorientierten Entwicklungsbericht. Der Tonfall entspricht den pädagogischen Leitlinien unseres Trägers und richtet sich an Eltern.
 
 ## 2. Variablen
-Bitte ersetze die Begriffe in den Klammern `[...]` durch deine aktuellen Notizen.
+Bitte ersetze die Begriffe in den Klammern `{{...}}` durch deine aktuellen Notizen.
 * `{{alter_name}}` | Stammdaten zur Einordnung der aktuellen Entwicklungsphase des Kindes.
 * `{{beobachtungen}}` | Input aus alltagsintegrierten Beobachtungen (Freispiel und strukturierte Situationen).
 * `{{fokusthema_status}}` | Definition des pädagogischen Schwerpunkts inkl. Status (z. B. Ampelsystem nach QM-Vorgabe).
