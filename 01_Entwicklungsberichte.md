@@ -4,6 +4,10 @@
 **Status:** Aktiv / Im Test
 **Einsatzbereich:** Pädagogische Fachkräfte / Gruppenleitung
 
+## 🛠 Technische Umsetzung
+Der ausführbare Prompt für dieses Modul ist in der entsprechenden Konfigurationsdatei hinterlegt:
+👉 **[Hier geht es zur technischen Prompt-Datei (YAML)](entwicklungsberichte.prompt.yml)**
+
 ## 1. Ziel des Prompts
 Dieser Prompt transformiert rohe, unstrukturierte Beobachtungsstichpunkte einer pädagogischen Fachkraft in einen flüssigen, wertschätzenden und ressourcenorientierten Entwicklungsbericht. Der Tonfall entspricht den pädagogischen Leitlinien unseres Trägers und richtet sich an Eltern.
 
