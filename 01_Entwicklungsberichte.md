@@ -146,17 +146,22 @@ Die Prompts 2 bis 5 liefen in Ollama 0.40.26, jeweils mit Prompt 1 als System-Pr
 | qwen3:30b, mit Denkmodus | 21 von 24 | 0 | 0 |
 | qwen3.5:9b, ohne Denkmodus | 7 von 24 | 15 | 0 |
 | qwen3.5:9b, mit Denkmodus | 10 von 24 | 5 | 8 |
+| qwen4:35b, ohne Denkmodus | 11 von 24 | 12 | 0 |
+| qwen4:35b, mit Denkmodus | 12 von 24 | 11 | 0 |
 
-| Fehlerfreie Antworten | qwen3:30b, mit Denkmodus | qwen3.5:9b, ohne Denkmodus | qwen3.5:9b, mit Denkmodus |
-|---|---|---|---|
-| 2 Bericht aus Stichpunkten | 5 von 6 | 0 von 6 | 4 von 6 |
-| 3 Stil mit Beispielen | 6 von 6 | 4 von 6 | 0 von 6 |
-| 4 Erst ordnen, dann schreiben | 6 von 6 | 0 von 6 | 1 von 6 |
-| 5 Entwurf prüfen | 4 von 6 | 3 von 6 | 5 von 6 |
+`qwen4:35b` steht hier für `qwen4:35b-a3b` in der Quantisierung Q4_K_M (37 GB).
+
+| Fehlerfreie Antworten | qwen3:30b, mit Denkmodus | qwen3.5:9b, ohne Denkmodus | qwen3.5:9b, mit Denkmodus | qwen4:35b, ohne Denkmodus | qwen4:35b, mit Denkmodus |
+|---|---|---|---|---|---|
+| 2 Bericht aus Stichpunkten | 5 von 6 | 0 von 6 | 4 von 6 | 0 von 6 | 0 von 6 |
+| 3 Stil mit Beispielen | 6 von 6 | 4 von 6 | 0 von 6 | 6 von 6 | 6 von 6 |
+| 4 Erst ordnen, dann schreiben | 6 von 6 | 0 von 6 | 1 von 6 | 0 von 6 | 1 von 6 |
+| 5 Entwurf prüfen | 4 von 6 | 3 von 6 | 5 von 6 | 5 von 6 | 5 von 6 |
 
 - Das kleine Modell `qwen3.5:9b` erfindet ohne Denkmodus häufig etwas dazu, zum Beispiel Marte-Meo-Elemente, die niemand notiert hat.
 - Mit Denkmodus klappt Prompt 2 besser. Bei anderen Prompts bleiben Antworten leer, weil die Überlegungen den Kontext von 8192 Tokens aufbrauchen.
-- Eine Temperature von 0,2 brachte keinen klaren Vorteil gegenüber 0,7.
+- `qwen4:35b` lässt keine Antwort leer und ist bei Prompt 3 in allen Läufen fehlerfrei. Bei Prompt 2 und 4 dichtet es aber fast immer etwas dazu, mit Denkmodus oft nur Kleinigkeiten.
+- Eine Temperature von 0,2 brachte keinen klaren Vorteil: 33 von 60 fehlerfreien Antworten, mit 0,7 waren es 28.
 
 **Grenzen:** Pro Prompt gab es nur einen Satz Stichpunkte. Test und Bewertung liefen mit Claude Code, eine zweite unabhängige Bewertung fehlt. Im Test stand in der Rolle des System-Prompts zusätzlich der Name des Trägers.
 
